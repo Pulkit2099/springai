@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# next.js
+.next/
+out/
+build/
+
+# maven
+backend/target/
+
+# env / secrets
+.env
+.env.local
+!.env.example
+
+# vercel
+.vercel/
+
+# editors / os
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# logs
+npm-debug.log*
+*.log

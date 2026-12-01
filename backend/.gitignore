@@ -1,0 +1,6 @@
+# Local secrets - never commit this file.
+target/
+.env
+*.iml
+.idea/
+.vscode/

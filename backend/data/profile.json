@@ -1,0 +1,83 @@
+{
+  "name": "Pulkit",
+  "title": "Full-Stack Developer",
+  "image": "/persona/main.jpg",
+  "bio": "I'm a passionate full-stack developer with expertise in React, Next.js, and Node.js. I love building clean, performant web applications and exploring new technologies.",
+  "experience": [
+    {
+      "role": "Senior Frontend Developer",
+      "company": "Tech Corp",
+      "duration": "2022 - Present",
+      "description": "Leading frontend architecture for a SaaS platform serving 50K+ users."
+    },
+    {
+      "role": "Full-Stack Developer",
+      "company": "StartupXYZ",
+      "duration": "2020 - 2022",
+      "description": "Built and shipped the MVP of a real-time collaboration tool using React and Node.js."
+    },
+    {
+      "role": "Junior Developer",
+      "company": "WebAgency",
+      "duration": "2018 - 2020",
+      "description": "Developed responsive websites and contributed to internal tooling."
+    }
+  ],
+  "journey": [
+    {
+      "year": "2018",
+      "milestone": "Started my professional journey as a Junior Developer"
+    },
+    {
+      "year": "2020",
+      "milestone": "Transitioned to full-stack role at StartupXYZ"
+    },
+    {
+      "year": "2022",
+      "milestone": "Promoted to Senior Frontend Developer at Tech Corp"
+    },
+    {
+      "year": "2024",
+      "milestone": "Launched my first open-source project with 1K+ GitHub stars"
+    }
+  ],
+  "skills": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Node.js",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Docker",
+    "GraphQL"
+  ],
+  "projects": [
+    {
+      "name": "CollabFlow",
+      "description": "A real-time collaboration tool with document editing and video chat",
+      "tech": [
+        "React",
+        "Node.js",
+        "WebSocket",
+        "WebRTC"
+      ]
+    },
+    {
+      "name": "DevMetrics",
+      "description": "Developer productivity dashboard with GitHub integration",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Chart.js"
+      ]
+    }
+  ],
+  "followUpQuestions": [
+    "What's your experience with React?",
+    "Tell me about your journey into frontend development",
+    "What skills are you strongest in?",
+    "What projects have you worked on?",
+    "How did you get started in tech?"
+  ]
+}
